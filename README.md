@@ -17,10 +17,10 @@ No MCP server, no SDK, no build step — your agent calls the REST API directly.
 
 ```bash
 # Claude Code — personal skills (available in all projects):
-git clone https://github.com/viclone/viclone-skills ~/.claude/skills/viclone-skills
+git clone https://github.com/viclone-ai/viclone-skills ~/.claude/skills/viclone-skills
 
 # Claude Code — single project:
-git clone https://github.com/viclone/viclone-skills .claude/skills/viclone-skills
+git clone https://github.com/viclone-ai/viclone-skills .claude/skills/viclone-skills
 
 # Other agents (Cursor, OpenCode, …): copy the two markdown files
 # into the agent's skills/rules directory and point it at SKILL.md.
